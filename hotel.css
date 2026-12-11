@@ -1,0 +1,399 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+body{
+    background: #f8f5f0;
+    color: #333;
+    line-height: 1.6;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+header{
+    background: #1a1a1a;
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo{
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo span{
+    color: #c9a86a;
+}
+
+nav a{
+    margin-left: 22px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+nav a:hover{
+    color: #c9a86a;
+}
+
+.btn-book{
+    background: #c9a86a;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 25px;
+    margin-left: 22px;
+}
+
+/* Hero- Home */
+.hero{
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(house.JPG)center/cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.hero h1{
+    font-size: 52px;
+    line-height: 1.1;
+    max-width: 800px;
+}
+
+.hero-btns a{
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-weight: 700;
+    margin: 5px;
+}
+
+.btn-gold{
+    background: #c9a86a;
+    color: white;
+}
+.btn-white{
+    background: white;
+    color: #111;
+}
+
+/* General Section*/
+section{
+    padding: 70px 5%;
+}
+
+.section-title{
+    text-align: center;
+    margin-bottom: 40px;
+}
+.section-title h2{
+    font-size: 34px;
+    color: #1a1a1a;
+}
+.section-title p{
+    color: #777;
+    margin-top: 8px;
+}
+.section-title span{
+    color: #c9a86a;
+}
+
+/* Rooms */
+.rooms{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    gap: 25px;
+}
+.room-card{
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+.room-card img{
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.room-info{
+    padding: 22px;
+}
+.room-info h3{
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+.room-info p{
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+.price{
+    font-size: 22px;
+    font-weight: 800;
+    color: #c9a86a;
+}
+.price small{
+    font-size: 14px;
+    color: #888;
+    font-weight: 400;
+}
+.book-btn{
+    display: block;
+    text-align: center;
+    background: #1a1a1a;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-weight: 700;
+}
+
+/* About */
+
+.about-wrap{
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.about-wrap img{
+    flex: 1;
+    min-width: 300px;
+    width: 100%;
+    border-radius: 15px;
+    height: 400px;
+    object-fit: cover;
+}
+.about-text{
+    flex: 1;
+    min-width: 300px;
+}
+.about-text h2{
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+.about-text p{
+    color: #555;
+    margin-bottom: 12px;
+}
+.features div{
+    background: white;
+    padding: 14px;
+    border-radius: 10px;
+    font-weight: 600;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Dining */
+
+.dining{
+    background: #1a1a1a;
+    color: white;
+}
+.dining .section-title h2{
+    color: white;
+}
+.dining-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(280px, 1fr));
+}
+.dish{
+    background: #252525;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.dish img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.dish-info{
+    padding: 20px;
+}
+.dish-info h3{
+    color: #c9a86a;
+    margin-bottom: 6px;
+}
+
+/* Contact */
+.contact-wrap{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.contact-info{
+    flex: 1;
+    min-width: 280px;
+    background: #1a1a1a;
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+.contact-info h3{
+    color: #c9a86a;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+.contact-info p{
+    margin-bottom: 12px;
+}
+form{
+    flex: 1.5;
+    min-width: 300px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+form h3{
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+input,select,textarea{
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+form button{
+    width: 100%;
+    padding: 14px;
+    background: #c9a86a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+form button:hover{
+    background: #1a1a1a;
+}
+
+/* Footer */
+
+footer{
+    background: #111;
+    color: #aaa;
+    text-align: center;
+}
+footer b{
+    color: white;
+}
+
+/* Mobile */
+@media(max-width: 700px){
+.hero h1{
+    font-size: 36px;
+}    
+nav{display: none}
+header{justify-content: center}
+}
+
+/* Mission & Vision*/
+.vision{
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.vision2{
+    background: #f8f5f0;
+    padding: 22px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 250px;
+}
+
+.vision2 h2{
+    color: #c9a86a;
+}
+.vision2 p{
+    font-size: 15px;
+    margin-top: 8px;
+}
+.vision3{
+    background: #f8f5f0;
+    padding: 22px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 250px;
+}
+.vision3 h2{
+    color: #c9a86a;
+}
+.vision3 p{
+    font-size: 15px;
+    margin-top: 8px;
+}
+.vision4{
+    margin-top: 20px;
+    color: #555;
+}
+
+/* Numbers */
+.numbers{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(180px));
+    gap: 20px;
+    margin-top: 40px;
+    text-align: center;
+}
+.numbers2{
+    background: #1a1a1a;
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+.numbers2 h2{
+    color: #c9a86a;
+    font-size: 36px;
+}
+.numbers3{
+    background: #1a1a1a;
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+.numbers3 h2{
+    color: #c9a86a;
+    font-size: 36px;
+}
+.numbers4{
+    background: #1a1a1a;
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+.numbers4 h2{
+    color: #c9a86a;
+    font-size: 36px;
+}
+.numbers5{
+    background: #1a1a1a;
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+.numbers5 h2{
+    color: #c9a86a;
+    font-size: 36px;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Page Title</title>
+    <link rel='stylesheet' href='hotel.css'>
+</head>
+<body>
+
+    <section id="contact">
+        <div class="section-title">
+            <h2>Contact<span>Us & Book</span></h2>
+            <p>We reply within 20 minutes</p>
+        </div>
+        <div class="contact-wrap">
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <p><b>Address:</b><br> 12 Benson Avenue, Lekki Phase 1, Lagos, Nigeria</p>
+                <p><b>Phone:</b><br> +234 906 511 0194</p>
+                <p><b>Email:</b><br> bensonmaisonhotel@gmail.com</p>
+                <p><b>Check-in:</b> 2:00 PM &nbsp;
+                     I &nbsp;
+                    <b>Check-out:</b>12:00 PM</p>
+            </div>
+            <form action="process.php" method="post">
+                <h3>Book Your Room</h3>
+                <input type="text" name="name" placeholder="Your Full Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="tel" name="phone" placeholder="Your Phone Number" required>
+                <select name="room" required>
+                    <option value="">Select Room Type</option>
+                    <option>Deluxe King Room - N85,000</option>
+                    <option>Executive Suite - N120,000</option>
+                    <option>Presidential Suite - N250,000</option>
+                </select>
+                <input type="date" name="checkin" required>
+                <input type="date" name="checkout" required>
+                <textarea name="message" rows="3" placeholder="Any special request"></textarea>
+                <button type="submit">Send Booking Request</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p><b>The Benson Maison Hotel</b> - Luxury Stay in Lagos</p>
+        <p>@ 2026 The Benson Maison Hotel. All rights reserved.</p>
+    </footer>
+
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Benson Maison Hotel</title>
+    <link rel='stylesheet' href='hotel.css'>
+</head>
+<body>
+
+    <header>
+        <div class="logo">The Benson <span>Maison</span></div>
+        <nav>
+        <a href="home.html">Home</a>
+        <a href="rooms.html">Rooms</a>
+        <a href="about.html">About</a>
+        <a href="dining.html">Dining</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="contact.html" class="btn-book">Book Now</a>
+        </nav>
+    </header>
+    <!--Home Page-->
+    <section id="home" class="hero">
+        <p style="letter-spacing: 3px; color: #c9a86a; font-weight: 700;">Benson Maison Hotel</p>
+        <h1>Where Comfort Meets Royal Luxury</h1>
+        <p>Experience world-class rooms, delicious dining, and unforgettable service at the Benson
+            Maison Hotel.
+        </p>
+        <div class="hero-btns">
+            <a href="rooms.html" class="btn-gold">View Rooms</a>
+            <a href="contact.html" class="btn-white">Book Your Stay</a>
+        
+        </div>
+    </section>
+
+
+
+    <!--Rooms-->
+    <section id="rooms">
+        <div class="section-title">
+            <h2>Our<span>Rooms & Suites</span></h2>
+            <p>Choose the Perfect Room for your Stay</p>
+        </div>
+        <div class="rooms">
+            <div class="room-card">
+                <img src="hotel1.jpg" alt="Deluxe Room">
+                <div class="room-info">
+                    <h3>Deluxe King Room</h3>
+                    <p>King bed, 55 "Smart TV, Free Wi-Fi, Rain Shower, City View</p>
+                    <div class="price">N85,000<small>/night</small></div>
+                    <a href="contact.html" class="book-btn">Book This Room</a>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <img src="hotel2.jpg" alt="Executive Room">
+                <div class="room-info">
+                    <h3>Executive Suites</h3>
+                    <p>Separate living room, Work desk, Mini bar, Breakfast included</p>
+                    <div class="price">N120,000<small>/night</small></div>
+                    <a href="contact.html" class="book-btn">Book This Room</a>
+                </div>
+            </div>
+
+            <div class="room-card">
+                <img src="hotel3.jpg" alt="Presidential suites">
+                <div class="room-info">
+                    <h3>Presidential Suite</h3>
+                    <p>Private Jacuzzi, Butler Service, Private lounge, Ocean view</p>
+                    <div class="price">N250,000<small>/night</small></div>
+                    <a href="contact.html" class="book-btn">Book This Room</a>
+                </div>
+            </div>  
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+     <!--Dining-->
+    <section id="dining" class="dining">
+        <div class="section-title">
+            <h2>Our<span>Dining Experience</span></h2>
+            <p>From local Nigerian dishes to Continental cuisine</p>
+        </div>
+        <div class="dining-grid">
+            <div class="dish">
+                <img src="food.jpg" alt="Continental">
+                <div class="dish-info">
+                    <h3>Palm Restaurant</h3>
+                    <p>Continental Breakfast, grilled chicken, pasta and fresh salads. Open 7am - 11pm.</p>
+                </div>
+            </div>
+
+             <div class="dish">
+                <img src="food2.jpg" alt="Local Dish">
+                <div class="dish-info">
+                    <h3>Naija Kitchen</h3>
+                    <p>Authentic Jollof Rice, Amala & Ewedu, Pepper Soup, Suya, and Ofada Rice.</p>
+                </div>
+            </div>
+
+             <div class="dish">
+                <img src="food3.jpg" alt="Bar">
+                <div class="dish-info">
+                    <h3>Sky & Lounge Bar</h3>
+                    <p>Cocktails, mocktails, wines, and live music every Friday night.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    
+    <section id="contact">
+        <div class="section-title">
+            <h2>Contact<span>Us & Book</span></h2>
+            <p>We reply within 20 minutes</p>
+        </div>
+        <div class="contact-wrap">
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <p><b>Address:</b><br> 12 Benson Avenue, Lekki Phase 1, Lagos, Nigeria</p>
+                <p><b>Phone:</b><br> +234 906 511 0194</p>
+                <p><b>Email:</b><br> bensonmaisonhotel@gmail.com</p>
+                <p><b>Check-in:</b> 2:00 PM &nbsp; I
+                    &nbsp; <b>Check-out:</b>12:00 PM</p>
+            </div>
+            <form action="process.php" method="post">
+                <h3>Book Your Room</h3>
+                <input type="text" name="name" placeholder="Your Full Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <input type="tel" name="phone" placeholder="Your Phone Number" required>
+                <select name="room" required>
+                    <option value="">Select Room Type</option>
+                    <option>Deluxe King Room - N85,000</option>
+                    <option>Executive Suite - N120,000</option>
+                    <option>Presidential Suite - N250,000</option>
+                </select>
+                <input type="date" name="checkin" required>
+                <input type="date" name="checkout" required>
+                <textarea name="message" rows="3" placeholder="Any special request"></textarea>
+                <button type="submit">Send Booking Request</button>
+            </form>
+        </div>
+    </section>
+
+   
+
+    
+    <!--About-->
+    <section id="about" style="background-color: white;">
+        <div class="about-wrap">
+            <img src="about.jpg" alt="Hotel Lobby">
+            <div class="about-text">
+                <h2>About The Benson Maison Hotel</h2>
+
+                <p>Located in the heart of Lagos, The Benson Maison Hotel has been 
+                    Welcoming guests for over 15 years with warm Nigerian Hospitality and International standards.
+                </p>
+
+                <p>Whether you are here for business, family holiday, or a romantic getaway, we make sure every
+                    moment feels special
+                </p>
+                <div class="features">
+                    <div>24/7 Power & Security</div>
+                    <div>Free High-Speed Wi-Fi</div>
+                    <div>Swimming Pool & Gym</div>
+                    <div>Airpot Pickup</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <footer>
+        <p><b>The Benson Maison Hotel</b> - Luxury Stay in Lagos</p>
+        <p>@ 2026 The Benson Maison Hotel. All rights reserved.</p>
+    </footer>
+
+
+
+</body>
+</html>
