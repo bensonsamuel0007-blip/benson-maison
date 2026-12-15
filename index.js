@@ -12,14 +12,16 @@ var message = document.getElementById("message").value;
 
 var myNumber= "2349065110194";
 
-var text = "Hello I want to Book a room%0A%0A" +
+var text = "Hello Benson Maison, I want to Book a room\n" +
     "Name: " + name  + "\n" +
     "Email: " + email + "\n" +
     "Phone:  " + phone + "\n" +
+     "Room: " + room + "\n" +
     "Checkin: " + checkin + "\n" +
     "Checkout: " + checkout + "\n" +
-    "Room: " + room + "\n" +
     "Message: " + message;
 
-window.open("https://wa.me/" + myNumber + "?text=" + encodeURIComponent(text), "_blank")
+    alert(text);
+
+window.open("https://wa.me/2349065110194?text=" + encodeURIComponent(text), "_blank")
 });
