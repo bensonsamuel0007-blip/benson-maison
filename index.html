@@ -131,20 +131,20 @@
                 <p><b>Check-in:</b> 2:00 PM &nbsp; I
                     &nbsp; <b>Check-out:</b>12:00 PM</p>
             </div>
-            <form action="https://wa.me/2349065110194" method="get" target="_blank">
+            <form id="bookingForm">
                 <h3>Book Your Room</h3>
-                <input type="text" name="name" placeholder="Your Full Name" required>
-                <input type="email" name="email" placeholder="Your Email" required>
-                <input type="tel" name="phone" placeholder="Your Phone Number" required>
-                <select name="room" required>
+                <input type="text" name="name" id="name" placeholder="Your Full Name" required>
+                <input type="email" name="email" id="email" placeholder="Your Email" required>
+                <input type="tel" name="phone" id="phone" placeholder="Your Phone Number" required>
+                <select name="room" id="room" required>
                     <option value="">Select Room Type</option>
                     <option>Deluxe King Room - N85,000</option>
                     <option>Executive Suite - N120,000</option>
                     <option>Presidential Suite - N250,000</option>
                 </select>
-                <input type="date" name="checkin" required>
-                <input type="date" name="checkout" required>
-                <textarea name="message" rows="3" placeholder="Any special request"></textarea>
+                <input type="date" name="checkin" id="checkin" required>
+                <input type="date" name="checkout" id="checkout" required>
+                <textarea name="message" id="message" rows="3" placeholder="Any special request"></textarea>
                 <button type="submit">Send Booking Request</button>
             </form>
         </div>
@@ -183,6 +183,6 @@
     </footer>
 
 
-
+<script src="index.js"></script>
 </body>
 </html>
