@@ -1,14 +1,16 @@
 document.getElementById("bookingForm").addEventListener("submit", function(e){
     e.preventDefault();
 
+var form = e.target;
+var inputs = form.querySelectorAll("input, select, textarea");
 
-var name = document.getElementById("name").value;
-var email = document.getElementById("email").value;
-var phone = document.getElementById("phone").value;
-var room = document.getElementById("room").value;
-var checkin = document.getElementById("checkin").value;
-var checkout = document.getElementById("checkout").value;
-var message = document.getElementById("message").value;
+var name = inputs[0] ? inputs[0].value : "";
+var email = inputs[1] ? inputs[1].value : "";
+var phone = inputs[2] ? inputs[2].value : "";
+var room = inputs[3] ? inputs[3].value : "";
+var checkin = inputs[4] ? inputs[4].value : "";
+var checkout = inputs[5] ? inputs[5].value : "";
+var message = inputs[6] ? inputs[6].value : "";
 
 var myNumber= "2349065110194";
 
